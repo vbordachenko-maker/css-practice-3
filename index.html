@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сторінка Вадима</title>
+
+    <!-- CSS-змінні -->
+    <style>
+        :root {
+            --main-color: #3498db;
+            --secondary-color: #e67e22;
+            --text-color: #333;
+            --font-size: 16px;
+            --spacing: 20px;
+        }
+    </style>
+
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+    <header class="main-header">
+        <h1 id="main-title">Моя сторінка — Вадим Бордаченко</h1>
+        <nav class="navigation">
+            <a href="#intro" class="nav-link">Вступ</a>
+            <a href="#table-section" class="nav-link">Таблиця</a>
+            <a href="#media-section" class="nav-link">Медіа</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="intro-section" id="intro">
+            <h2 class="section-title">Про мене</h2>
+            <p class="intro-text">Привіт! Мене звати <strong>Вадим</strong>. Я не маю особливих хобі, але люблю проводити час на свіжому повітрі, гуляти в парку та насолоджуватися природою. Моя улюблена гра: <em>World Of Tanks</em>.</p>
+        </section>
+
+        <section class="table-section" id="table-section">
+            <h2 class="section-title">Моя улюблена їжа</h2>
+            <table>
+                <tr class="table-row-odd">
+                    <th>Страва</th>
+                    <th>Ціна</th>
+                </tr>
+                <tr class="table-row-even">
+                    <td>Борщ</td>
+                    <td>50₴</td>
+                </tr>
+                <tr class="table-row-odd">
+                    <td>Піца</td>
+                    <td>120₴</td>
+                </tr>
+                <tr class="table-row-even">
+                    <td>Суші</td>
+                    <td>150₴</td>
+                </tr>
+                <tr class="table-row-odd">
+                    <td>Салат «Цезар»</td>
+                    <td>80₴</td>
+                </tr>
+                <tr class="table-row-even">
+                    <td>Бургер</td>
+                    <td>100₴</td>
+                </tr>
+            </table>
+        </section>
+
+        <section class="media-section" id="media-section">
+            <h2 class="section-title">Мої медіа</h2>
+            <img src="images/image1.jpg" alt="Моє фото">
+            <video controls width="600">
+                <source src="media/video.mp4" type="video/mp4">
+                Ваш браузер не підтримує відео.
+            </video>
+        </section>
+    </main>
+
+    <footer id="footer">
+        © 2025 Вадим Бордаченко
+    </footer>
+</body>
+</html>
